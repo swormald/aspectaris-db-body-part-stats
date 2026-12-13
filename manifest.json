@@ -4,7 +4,7 @@
   "repoType": "db-shard",
   "name": "Body part stats",
   "entrypoints": {
-    "snapshot": "stats.json"
+    "snapshot": "data/stats.json"
   },
   "provides": [
     "aspectaris.part-stats.v1"
